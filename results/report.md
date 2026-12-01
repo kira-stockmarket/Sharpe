@@ -2,8 +2,8 @@
 
 **Since 2011**
 
-- **Top 10 Max Sharpe Strategy Cumulative Return:** 1131.94%
-- **Nifty 50 Buy & Hold Cumulative Return:** 275.79%
+- **Top 10 Max Sharpe Strategy Cumulative Return:** 1291.39%
+- **Nifty 50 Buy & Hold Cumulative Return:** 322.09%
 
 ### Latest Target Weights (for current year execution)
 - **RELIANCE.NS**: 26.10%
